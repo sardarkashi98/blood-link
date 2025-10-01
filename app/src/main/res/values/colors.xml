@@ -1,0 +1,45 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Theme Colors -->
+
+    <color name="divider_color">#E0E0E0</color>
+
+    <color name="light_background">#F8F9FA</color>
+    <color name="primary_color">#E53935</color>
+    <color name="secondary_text">#666666</color>
+    <color name="image_placeholder">#F5F5F5</color>
+    <!-- Colors for Light Mode -->
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="lightGray">#E0E0E0</color>
+    <color name="success_green">#4CAF50</color>
+
+    <!-- Colors for Dark Mode -->
+    <color name="darkContentBodyColor">#121212</color>
+    <color name="darkContentTextColor">#282626</color>
+    <color name="darkMiniTitle">#141313</color>
+    <color name="darkColorPrimary">#121212</color>
+    <color name="darkColorAccent">#121212</color>
+    <!--colors for dark mode-->
+    <color name="contentBodyColor">#000</color>
+    <color name="contentTextColor">#121212</color>
+    <color name="miniTitle">#070707</color>
+
+    <!-- Additional Colors -->
+    <color name="colorHint">#B0B0B0</color>
+    <color name="bottom_nav_colors">#FF4081</color>
+    <color name="gray">#808080</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="dark_gray">#121212</color>
+    <color name="imageBorderColor">#FF0000</color>
+    <color name="red">#FF0000</color>
+
+    <!-- Replace with your desired color -->
+</resources>

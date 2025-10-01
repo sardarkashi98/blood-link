@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="loadingText" type="id" />
+    <item name="btnGoogleLogin" type="id" />
+    <item name="forgotPassword" type="id" />
+    <item name="btnlogin" type="id" />
+    <item name="centerContainer" type="id" />
+</resources>

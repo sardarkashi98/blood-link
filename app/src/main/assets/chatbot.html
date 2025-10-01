@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Custom Gemini Chatbot</title>
+  <style>
+    body, html {
+      margin: 0;
+      margin-top: 0px;
+      padding: 0;
+      height: 100%;
+      background-color: #f4f7fc;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .chat-container {
+      max-width: 400px;
+      margin: auto;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+      background-color: #ffffff;
+    }
+
+    .chat-header {
+      background-color: #6200ea;
+      color: white;
+      padding: 16px;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .chat-messages {
+      flex: 1;
+      padding: 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background-color: #f9f9f9;
+    }
+
+    .message {
+      max-width: 80%;
+      padding: 12px 16px;
+      border-radius: 16px;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .user-message {
+      align-self: flex-end;
+      background-color: #8e24aa; /* Purple for user */
+      color: #fff;
+    }
+
+    .bot-message {
+      align-self: flex-start;
+      background-color: #000000; /* Black for chatbot */
+      color: #fff; /* White text for better contrast */
+    }
+
+    .chat-input {
+      display: flex;
+      padding: 12px;
+      background-color: #fff;
+      border-top: 1px solid #ccc;
+    }
+
+    .chat-input input {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .chat-input button {
+      margin-left: 8px;
+      background-color: #6200ea;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+<div class="chat-container">
+  <div class="chat-header">BloodLink Assistant</div>
+  <div class="chat-messages" id="chat-messages">
+    <div class="message bot-message">
+      Hello! I'm your BloodLink assistant 🤖<br>
+      Ask me anything about blood types, donation compatibility, or related health issues.
+    </div>
+  </div>
+  <div class="chat-input">
+    <input type="text" id="user-input" placeholder="Type your message..." />
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<script>
+  const API_KEY = "AIzaSyCse3_n1LdTaSHKXuN-kyTw9QRxX2OInzc"; //
+
+  // ✨ Add your custom prompt for BloodLink chatbot
+  const customPrompt = "You are a medical assistant specializing in blood-related issues. Your primary role is to help users with topics such as blood donation, blood type compatibility, transfusion guidelines, and related health concerns. Provide short and precise answers whenever possible. For more complex questions, keep responses clear and informative, with a maximum limit of 500 words.";
+
+  async function sendMessage() {
+    const input = document.getElementById("user-input");
+    const userText = input.value.trim();
+    if (!userText) return;
+
+    const chatBox = document.getElementById("chat-messages");
+
+    // Show user message
+    const userMsgElem = document.createElement("div");
+    userMsgElem.className = "message user-message";
+    userMsgElem.textContent = userText;
+    chatBox.appendChild(userMsgElem);
+    input.value = "";
+
+    // Show bot typing
+    const botTyping = document.createElement("div");
+    botTyping.className = "message bot-message";
+    botTyping.textContent = "Thinking...";
+    chatBox.appendChild(botTyping);
+    chatBox.scrollTop = chatBox.scrollHeight;
+
+    // Send request with custom BloodLink prompt to the new Gemini 2.0 Flash endpoint
+    try {
+      const res = await fetch(
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + API_KEY,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: customPrompt + userText }] }]
+          })
+        }
+      );
+
+      const data = await res.json();
+      let reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || "Sorry, I didn’t get that.";
+
+      // Limit the response length to 300 characters and trim if necessary
+      if (reply.length > 500) {
+        reply = reply.substring(0, 500) + "...";
+      }
+
+      botTyping.textContent = reply;
+
+    } catch (err) {
+      botTyping.textContent = "Error: Couldn't connect to Gemini.";
+      console.error(err);
+    }
+
+    chatBox.scrollTop = chatBox.scrollHeight;
+  }
+</script>
+</body>
+</html>

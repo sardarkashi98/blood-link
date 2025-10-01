@@ -1,0 +1,180 @@
+{
+  "project_info": {
+    "project_number": "752618228762",
+    "firebase_url": "https://my-personal-projects-muizz-default-rtdb.firebaseio.com",
+    "project_id": "my-personal-projects-muizz",
+    "storage_bucket": "my-personal-projects-muizz.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752618228762:android:72dff64e6784155643d5a3",
+        "android_client_info": {
+          "package_name": "com.amr.bloodlink"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "752618228762-sh3ubs0if090d7729ngo4uupi7tca0dp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.amr.bloodlink",
+            "certificate_hash": "acd257a70d98c0d1520425d2c6491627afa04340"
+          }
+        },
+        {
+          "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfFJgtYOAX6SoWNkBtSxuqK4wV0HV4yss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752618228762:android:da7f64b1f7d3cc3843d5a3",
+        "android_client_info": {
+          "package_name": "com.amr.healthcare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfFJgtYOAX6SoWNkBtSxuqK4wV0HV4yss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752618228762:android:91d351dfc62a1b4f43d5a3",
+        "android_client_info": {
+          "package_name": "com.amr.parkinsondisease"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfFJgtYOAX6SoWNkBtSxuqK4wV0HV4yss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752618228762:android:51a88f778529a3b343d5a3",
+        "android_client_info": {
+          "package_name": "com.amr.transistor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "752618228762-0isvrprp8hmiaimaas4fndo5p11s4766.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.amr.transistor",
+            "certificate_hash": "fb37b3259e5877c77560f707ba0c692b728fa9d0"
+          }
+        },
+        {
+          "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfFJgtYOAX6SoWNkBtSxuqK4wV0HV4yss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752618228762:android:37355968bd05847043d5a3",
+        "android_client_info": {
+          "package_name": "com.example.khaataa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "752618228762-t3o4qgn1beh20fkdne8p974c5ar3ldqe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.khaataa",
+            "certificate_hash": "18c85a6b1b33f0246bc72a5cf90c62b0cdf72a05"
+          }
+        },
+        {
+          "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfFJgtYOAX6SoWNkBtSxuqK4wV0HV4yss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "752618228762-j5lei3ej1f4rtcbk2irtvvjmg288m9uc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
